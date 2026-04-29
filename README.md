@@ -1,4 +1,4 @@
-# B.Tech R&Ai-MRU-Batch No:2K25CSUN06027 -Task 9- Stakeholder Mapping
+# B.Tech R&Ai-MRU-Batch No: MRU-INEC-0825-CSE2029 -Task 9- Stakeholder Mapping
 
 ## Topic:
 5G Upgrade in Mobile Phones
